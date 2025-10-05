@@ -10,7 +10,7 @@ This example designs, simulates, and plots a **series RLC bandpass filter** usin
 
 ## Installation
 ```bash
-pip install -e .
+git clone https://github.com/abojji1/bandpass_filter.git
 ```
 
 ## Usage
